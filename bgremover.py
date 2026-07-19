@@ -18,20 +18,20 @@ st.markdown(
         --border: rgba(255,255,255,0.12);
     }
     html, body {
-        height: 100%;
-        overflow: hidden;
+        height: auto;
+        overflow: auto;
     }
     [data-testid="stAppViewContainer"] {
         background: linear-gradient(135deg, #020617 0%, #0f172a 45%, #111827 100%);
         color: var(--text);
         min-height: 100vh;
-        overflow: hidden;
+        overflow: visible;
     }
     .block-container {
         padding-top: 1rem;
-        padding-bottom: 0.2rem;
+        padding-bottom: 1.5rem;
         max-width: 100%;
-        overflow: hidden;
+        overflow: visible;
     }
     .hero {
         background: linear-gradient(135deg, rgba(79,70,229,0.25), rgba(6,182,212,0.18));
